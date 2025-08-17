@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Assessment Belajar Android Form</string>
+    <string name="title_app">Assessment Belajar Android Form</string>
+    <string name="title_app_result">Anda Telah Berhasil Mengisikan Assessment Belajar Android</string>
+    <string name="nim">NIM</string>
+    <string name="nim_hint">Ketikkan NIM Anda</string>
+    <string name="nama">Nama</string>
+    <string name="nama_hint">Ketikkan Nama Lengkap Anda</string>
+    <string name="semester">Semester</string>
+    <string name="os_version">Nama Versi OS dan Bitnya</string>
+    <string name="os_version_hint">Ketikkan Nama Versi OS dan Bitnya</string>
+    <string name="ram">RAM</string>
+    <string name="ram_hint">Ketikkan jumlah RAM pada Device</string>
+    <string name="cpu">Nama CPU</string>
+    <string name="cpu_hint">Ketikkan CPU yang digunakan</string>
+    <string name="deployment">Deployment</string>
+    <string name="merk_hp">Merk HP</string>
+    <string name="merk_hp_lainnya">Merk HP Lainnya</string>
+    <string name="os_hp">OS HP dan Versinya</string>
+    <string name="os_hp_hint">Ketikkan OS HP dan Versinya</string>
+    <string name="ukuran_hp">Ukuran HP</string>
+    <string name="ukuran_hp_hint">Ketikkan Ukuran HP</string>
+    <string name="penggunaan_internet">Penggunaan Internet Ketika Ngoding?</string>
+    <string name="section_instalasi_android_studio">INSTALASI ANDROID STUDIO</string>
+    <string name="versi_android_studio">Nama Versi Android Studio yang Diinstall</string>
+    <string name="versi_android_studio_hint">Nama Versi Android Studio yang Diinstall</string>
+
+    <string name="os">OS dari Device yang Digunakan</string>
+    <string name="rad_windows">Windows</string>
+    <string name="rad_macos">MacOS</string>
+    <string name="rad_linux">Linux</string>
+
+    <string name="device">Device yang Digunakan untuk Coding</string>
+    <string name="rad_pc">PC Desktop</string>
+    <string name="rad_laptop">Laptop</string>
+    <string name="rad_tidak_punya">Tidak Punya</string>
+
+    <string name="instalasi_android_studio">Sudah Install Android Studio?</string>
+    <string name="rad_sudah">Sudah</string>
+    <string name="rad_belum">Belum</string>
+
+    <string name="info">Info Pengembang</string>
+    <string name="submit">Simpan</string>
+
+</resources>
